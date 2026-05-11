@@ -1,0 +1,371 @@
+[0] Style=None: МИНИСТЕРСТВО НАУКИ И ВЫСШЕГО ОБРАЗОВАНИЯ 
+[1] Style=None: РОССИЙСКОЙ ФЕДЕРАЦИИ
+[3] Style='Normal': ФЕДЕРАЛЬНОЕ ГОСУДАРСТВЕННОЕ БЮДЖЕТНОЕ
+[4] Style='Normal': ОБРАЗОВАТЕЛЬНОЕ УЧРЕЖДЕНИЕ ВЫСШЕГО ОБРАЗОВАНИЯ
+[5] Style='Normal': «ВОРОНЕЖСКИЙ ГОСУДАРСТВЕННЫЙ ТЕХНИЧЕСКИЙ УНИВЕРСИТЕТ»
+[7] Style='Стиль для титульных листов': Факультет информационных технологий и компьютерной безопасности
+[8] Style='Стиль для титульных листов': (факультет)
+[10] Style='Стиль для титульных листов': Кафедра  Систем управления и информационных технологий в строительстве	
+[15] Style='Normal': КУРСОВОЙ ПРОЕКТ
+[18] Style='Normal': по дисциплине Web-технологии									
+[20] Style='Normal': Тема «Разработка web-приложения»								                                                
+[27] Style='Normal': Расчетно-пояснительная записка
+[29] Style='Normal': Разработал студент					М. В. Швец			
+[30] Style='Normal':                                                             	Подпись, дата                    Инициалы, фамилия
+[32] Style='Normal': Руководитель                                 					О. В. Курипта		
+[33] Style='Normal':                                                             	Подпись, дата                    Инициалы, фамилия
+[39] Style='Normal': Защищена ___________________ 		Оценка _____________________________
+[40] Style='Normal':                                 дата
+[45] Style='Normal': 2026
+[46] Style='Стиль для титульных листов': МИНИСТЕРСТВО НАУКИ И ВЫСШЕГО ОБРАЗОВАНИЯ 
+[47] Style='Стиль для титульных листов': РОССИЙСКОЙ ФЕДЕРАЦИИ
+[49] Style='Стиль для титульных листов': ФЕДЕРАЛЬНОЕ ГОСУДАРСТВЕННОЕ БЮДЖЕТНОЕ 
+[50] Style='Стиль для титульных листов': ОБРАЗОВАТЕЛЬНОЕ УЧРЕЖДЕНИЕ ВЫСШЕГО ОБРАЗОВАНИЯ
+[51] Style='Стиль для титульных листов': «ВОРОНЕЖСКИЙ ГОСУДАРСТВЕННЫЙ ТЕХНИЧЕСКИЙ УНИВЕРСИТЕТ»
+[52] Style='Стиль для титульных листов': (ФГБОУ ВО «ВГТУ»)
+[54] Style='Стиль для титульных листов': Кафедра Систем управления и информационных технологий в строительстве	
+[56] Style='Normal': ЗАДАНИЕ
+[57] Style='Normal': на курсовой проект
+[59] Style='Normal': по дисциплине Web-технологии									
+[61] Style='Стиль для титульных листов': Тема работы Разработка web-приложения							
+[63] Style='Стиль для титульных листов': Студент группы бИСТ-234	                 Швец Михаил Вячеславович			
+[64] Style='Стиль для титульных листов':                                                     	        Фамилия, имя, отчество
+[66] Style='Стиль для титульных листов': Вариант 1												
+[67] Style='Стиль для титульных листов': Технические условия процессор Intel core i5-14600kf, операционная система Windows 11, ОЗУ 32,0 ГБ											
+[69] Style='Стиль для титульных листов': Содержание и объем проекта (графические работы, расчеты и прочее):
+[70] Style='Стиль для титульных листов': анализ предметной области и выбор средств реализации (8 страниц); проектирование системы (5 страниц); разработка программного продукта (12 страниц); 13 рисунков, 4 таблицы, 1 приложение.
+[72] Style='Стиль для титульных листов': Сроки выполнения этапов анализ предметной области и выбор средств реализации (25.09 – 07.10); проектирование системы (09.10 – 28.10); разработка программного продукта (30.10 – 16.12); оформление пояснительной записки (03.12 – 18.12)																
+[75] Style='Стиль для титульных листов': Срок защиты курсового проекта 	    26. 12. 2025		
+[79] Style='Стиль для титульных листов': Руководитель     								          О. В. Курипта	
+[80] Style='Стиль для титульных листов':                                                    Подпись, дата                   	      Инициалы, фамилия 
+[82] Style='Стиль для титульных листов': Задание принял студент              	               16. 09. 2025		М. В. Швец		
+[83] Style='Стиль для титульных листов':                                                   	          Подпись, дата                  	       Инициалы, фамилия
+[86] Style='TOC Heading': Лист замечания руководителя
+[138] Style='Heading 1': ВВЕДЕНИЕ
+[141] Style='Heading 1': 1	Анализ предметной области и выбор средств реализации
+[143] Style='Heading 2': 	1.1	Анализ предметной области
+[146] Style='Heading 2': 	1.2	Функциональные требования
+[148] Style='Normal': 	Для формализации процессов разработки и последующего тестирования системы, функциональные требования (Functional Requirements, FR) разбиты на логические подсистемы и проиндексированы сквозной нумерацией.
+[149] Style='Normal': 	Таблица 1 – Функциональные требования к системе
+[151] Style='Normal': Продолжение таблицы 1
+[152] Style='Normal': Продолжение таблицы 1
+[154] Style='Normal': 	Представленный перечень функциональных требований в полной мере описывает ожидаемое поведение разрабатываемой системы и определяет основные сценарии взаимодействия пользователя с веб-приложением. Реализация данных функций является ядром проекта. Однако для обеспечения надежности, защиты пользовательских данных, а также комфортной работы с интерфейсом на различных устройствах, необходимо определит
+[156] Style='Heading 2': 	1.3	Нефункциональные требования 
+[158] Style='Normal': 	Нефункциональные требования (Non-Functional Requirements, NFR) определяют системные свойства, атрибуты качества и технологические ограничения, накладываемые на архитектуру и пользовательский интерфейс разрабатываемого веб-приложения. Для удобства трассировки и контроля качества они систематизированы в виде таблицы.
+[163] Style='Normal': Таблица 2 – Нефункциональные требования к системе
+[166] Style='Normal': 	Продолжение таблицы 2
+[168] Style='Normal': Зафиксированные нефункциональные требования и технические ограничения напрямую влияют на выбор архитектурных паттернов и программных инструментов. На основе сформированного набора функциональных и нефункциональных критериев далее производится обоснованный выбор стека технологий для реализации серверной и клиентской частей системы.
+[173] Style='Heading 2': 1.4	Стек технологий для серверной части
+[175] Style='Normal': 	Выбор средств реализации серверной части обусловлен необходимостью создания безопасного и масштабируемого REST API. В качестве основного языка программирования выбрана Java 21, а базовым архитектурным фреймворком выступает Spring Boot 3.2. Это позволяет значительно ускорить процесс разработки за счет автоматической конфигурации компонентов [2].
+[176] Style='Normal': Для реализации бизнес-логики и хранения данных применяется следующий набор технологий:
+[177] Style='Normal': 1)	Spring Security и JWT (JSON Web Token): используются для реализации механизма бессостоятельной (stateless) авторизации без хранения сессий на сервере (согласно требованию NFR-1.2).
+[178] Style='Normal': 2)	СУБД PostgreSQL: надежная реляционная база данных, выбранная для хранения сложных связей социальной сети (таких как графы друзей и черные списки). Для обеспечения простоты развертывания БД запускается в изолированном Docker-контейнере.
+[179] Style='Normal': 3)	Spring Data JPA и Hibernate: применяются для реализации объектно-реляционного отображения (ORM). Они автоматизируют генерацию SQL-запросов и обеспечивают защиту системы от SQL-инъекций.
+[180] Style='Normal': 4)	Lombok: используется для автоматической генерации геттеров, сеттеров и конструкторов, что минимизирует количество шаблонного кода.
+[182] Style='Heading 2': 	1.5	Стек технологий для клиентской части
+[195] Style='Heading 1': 2	Проектирование системы
+[197] Style='Heading 2': 	2.1	Проектирование архитектуры серверной части
+[199] Style='Normal': Архитектура серверной части разрабатываемого приложения базируется на паттерне многослойной архитектуры (Layered Architecture). Данный подход обеспечивает строгое разделение зон ответственности между компонентами системы, снижает их связность и значительно упрощает дальнейшее масштабирование и поддержку кодовой базы [3].
+[200] Style='Normal': Обработка каждого HTTP-запроса проходит строго последовательно через следующие логические слои:
+[201] Style='Normal': 1)	Слой безопасности (Security Layer): Является входной точкой системы. Реализован посредством фильтра аутентификации (JwtAuthFilter). Отвечает за перехват запросов, валидацию JWT-токена и внедрение контекста безопасности авторизованного пользователя.
+[202] Style='Normal': 2)	Слой маршрутизации и представления API (Controller Layer): Содержит REST-контроллеры. Отвечает за прием HTTP-запросов, извлечение параметров (из тела, заголовков или пути запроса) и делегирование задач на уровень бизнес-логики. Данный слой не содержит алгоритмов обработки данных и возвращает клиенту готовый ответ в формате JSON.
+[203] Style='Normal': 3)	Слой бизнес-логики (Service Layer): Выступает ядром приложения. Содержит классы-сервисы, реализующие основные системные алгоритмы: расчет статистики, проверку блокировок (черных списков), логику формирования социального графа и контроль настроек приватности.
+[204] Style='Normal': 4)	Слой доступа к данным (Data Access Layer): Реализован на базе интерфейсов Spring Data JPA (репозиториев). Абстрагирует бизнес-логику от специфики SQL-диалекта и отвечает за выполнение базовых CRUD-операций (создание, чтение, обновление, удаление) в базе данных PostgreSQL.
+[205] Style='Normal': 5)	Слой передачи данных (Data Transfer Objects): Для предотвращения утечек конфиденциальной информации (например, хэшей паролей) и контроля структуры ответов, обмен данными между клиентом и контроллерами осуществляется исключительно через специальные DTO-объекты, а не через прямые сущности базы данных (Entity).
+[207] Style='Normal': Рисунок 1 – Абстрактная архитектура серверной части
+[209] Style='Normal': Как видно из рисунка 1, подобная организация потока данных обеспечивает слабую связность компонентов (loose coupling). Запросы последовательно проходят фильтрацию и маршрутизацию, прежде чем попасть в слой бизнес-логики. Такое разделение позволяет в будущем легко заменять отдельные модули (например, перенести базу данных на другой сервер или изменить логику фильтрации), не затрагивая основное ядро
+[211] Style='Heading 2': 	2.2	Проектирование модели данных
+[215] Style='Heading 2': 	2.3	Проектирование REST API
+[217] Style='Normal': 	Взаимодействие между клиентской и серверной частями приложения осуществляется посредством программного интерфейса REST API. Обмен данными происходит по протоколу HTTP с использованием формата JSON.
+[218] Style='Normal': Для защиты маршрутов, требующих авторизации, применяется передача JWT-токена в HTTP-заголовке Authorization: Bearer <token>. Спецификация разработанного контракта взаимодействия представлена в таблице 4.
+[220] Style='Normal': Таблица 4 – Спецификация REST API
+[222] Style='Normal': Продолжение таблицы 4
+[224] Style='Normal': Представленная спецификация REST API формирует строгий информационный контракт взаимодействия между клиентской и серверной частями веб-приложения. Использование бессостоятельной (stateless) архитектуры с передачей JWT-токенов обеспечивает необходимый уровень безопасности, а унифицированный формат JSON гарантирует легкость интеграции и кроссплатформенность. Спроектированная многослойная архитектура
+[243] Style='Heading 1': 3	Разработка программного продукта
+[245] Style='Heading 2': 	3.1	Основные пакеты и классы
+[249] Style='Heading 2': 	3.2	Разработка клиентской части
+[251] Style='Heading 2': 	3.3	Развертывание приложения
+[253] Style='Normal': 	Развертывание программного продукта осуществляется в локальной среде с использованием современных практик изолированного запуска сервисов. Процесс разделен на три независимых этапа: инициализация базы данных, запуск серверного ядра и поднятие клиентского интерфейса.
+[254] Style='Normal': Для обеспечения идентичности сред разработки и исключения конфликтов версий программного обеспечения, СУБД PostgreSQL разворачивается в изолированном контейнере с использованием инструмента Docker. Декларативное описание инфраструктуры содержится в файле конфигурации docker-compose.yml. Поднятие контейнера выполняется в фоновом режиме, при этом пробрасывается стандартный порт (5432) и автоматическ
+[255] Style='Normal': 	Сборка и запуск Java-бэкенда осуществляются с помощью инструмента управления проектами Maven (mvn spring-boot:run). Перед запуском фреймворк Spring Boot считывает конфигурационный файл application.properties, в котором заданы параметры подключения к PostgreSQL, секретный ключ для подписи JWT-токенов и директория для сохранения загружаемых файлов (uploads/photos/). При успешном старте встроенный в
+[256] Style='Normal': 	Поскольку фронтенд спроектирован как Single Page Application без использования серверного рендеринга, для его работы требуется лишь отдача статических файлов (HTML, CSS, JS) в браузер. Однако, для корректной работы механизмов асинхронных запросов (fetch) и обхода ограничений политики безопасности CORS (Cross-Origin Resource Sharing) при локальной разработке, файлы не открываются напрямую с файлов
+[257] Style='Normal': 	Такая модульная схема развертывания обеспечивает слабую связность системы и позволяет разработчику независимо масштабировать или модифицировать каждый из узлов приложения.
+[259] Style='Normal': Рисунок 4 – Абстрактная схема взаимодействия клиента с сервером и СУБД
+[261] Style='Normal': На рисунке 4 представлена общая схема взаимодействия узлов системы. Клиентская часть не имеет прямого доступа к базе данных. Весь обмен информацией происходит через серверное ядро (Spring Boot), которое выступает в роли посредника: оно принимает HTTP-запросы от браузера, валидирует JWT-токен, транслирует бизнес-логику в SQL-запросы для PostgreSQL и возвращает клиенту готовый результат в формате JS
+[267] Style='Heading 2': 3.4	Описание пользовательского интерфейса
+[269] Style='Normal': 	Клиент, открыв браузер и введя в адресную строку https://«IP_адрес_или_доменное_имя»:5500/ и не будучи авторизованным в системе попадет на страницу входа.
+[271] Style='Heading 1': ЗАКЛЮЧЕНИЕ
+[275] Style='Heading 1': Список литературы
+[277] Style='Normal': 1.	
+[278] Style='Normal': 2.	Шевченко К. К., Бондаренко Т. В. Клиент-серверная архитектура //XII Международный молодежный форум «Образование. Наука. Производство». – 2020. – С. 2046-2049.
+[279] Style='Normal': 3.	Маркин Е. И., Рябова К. М., Артюшина Е. А. Разработка web-приложения с использованием архитектуры" клиент-сервер" //Международный студенческий научный вестник. – 2016. – №. 3-1. – С. 84-86.
+[280] Style='Normal': 4.	Reddy K. S. P., Upadhyayula S. Beginning Spring Boot 3. – Apress LP, 2022.
+[281] Style='Normal': 5.	Дорогина А. С., Сафонова О. Н., Тутова Н. В. Front-end разработка //Телекоммуникации и информационные технологии. – 2015. – Т. 2. – №. 2. – С. 69-72.
+[282] Style='Normal': 6.	Кочер П. С. Микросервисы и контейнеры Docker. – Litres, 2019.
+[283] Style='Normal': 7.	Мартишин С. А., Симонов В. Л., Храпченко М. В. Базы данных. Практическое применение СУБД SQL и NoSQL-типа для проектирования информационных систем. – 2017.
+[310] Style='Heading 1': ПРИЛОЖЕНИЕ А
+[311] Style='Normal': (Листинг кода на Java и JS)
+[314] Style='Normal': package com.example.socialnetwork;
+[316] Style='Normal': import org.springframework.boot.SpringApplication;
+[317] Style='Normal': import org.springframework.boot.autoconfigure.SpringBootApplication;
+[319] Style='Normal': @SpringBootApplication
+[320] Style='Normal': public class SocialNetworkApplication {
+[322] Style='Normal':     public static void main(String[] args) {
+[323] Style='Normal':         SpringApplication.run(SocialNetworkApplication.class, args);
+[324] Style='Normal':     }
+[326] Style='Normal': }
+[328] Style='Normal': package com.example.socialnetwork.service;
+[330] Style='Normal': @Service
+[331] Style='Normal': public class AuthService {
+[333] Style='Normal':     @Autowired
+[334] Style='Normal':     private UserRepository userRepository;
+[336] Style='Normal':     @Autowired
+[337] Style='Normal':     private PasswordEncoder passwordEncoder;
+[339] Style='Normal':     @Autowired
+[340] Style='Normal':     private JwtUtils jwtUtils;
+[342] Style='Normal':     @Autowired
+[343] Style='Normal':     private AuthenticationManager authenticationManager;
+[345] Style='Normal':     public AuthResponse register(RegisterRequest request) {
+[346] Style='Normal':         if (userRepository.existsByUsername(request.getUsername())) {
+[347] Style='Normal':             throw new RuntimeException("Username already exists");
+[348] Style='Normal':         }
+[349] Style='Normal':         User user = new User();
+[350] Style='Normal':         user.setUsername(request.getUsername());
+[351] Style='Normal':         user.setPassword(passwordEncoder.encode(request.getPassword()));
+[352] Style='Normal':         user.setFio(request.getFio());
+[353] Style='Normal':         user.setHobbies(request.getHobbies());
+[354] Style='Normal':         user.setEmail(request.getEmail());
+[355] Style='Normal':         user.setPhone(request.getPhone());
+[356] Style='Normal':         user.setBirthDate(request.getBirthDate());
+[357] Style='Normal':         user.setVisitsCount(0);
+[358] Style='Normal':         userRepository.save(user);
+[360] Style='Normal':         String token = jwtUtils.generateToken(user.getUsername());
+[361] Style='Normal':         return new AuthResponse(token, user.getId(), user.getUsername());
+[362] Style='Normal':     }
+[364] Style='Normal':     public AuthResponse login(LoginRequest request) {
+[365] Style='Normal':         Authentication authentication = authenticationManager.authenticate(
+[366] Style='Normal':                 new UsernamePasswordAuthenticationToken(request.getUsername(), request.getPassword())
+[367] Style='Normal':         );
+[368] Style='Normal':         SecurityContextHolder.getContext().setAuthentication(authentication);
+[369] Style='Normal':         String token = jwtUtils.generateToken(request.getUsername());
+[370] Style='Normal':         User user = userRepository.findByUsername(request.getUsername()).orElseThrow();
+[371] Style='Normal':         return new AuthResponse(token, user.getId(), user.getUsername());
+[372] Style='Normal':     }
+[373] Style='Normal': }
+[374] Style='Normal': package com.example.socialnetwork.security;
+[376] Style='Normal': import java.io.IOException;
+[378] Style='Normal': @Component
+[379] Style='Normal': public class JwtAuthFilter extends OncePerRequestFilter {
+[381] Style='Normal':     @Autowired
+[382] Style='Normal':     private JwtUtils jwtUtils;
+[384] Style='Normal':     @Autowired
+[385] Style='Normal':     private UserDetailsServiceImpl userDetailsService;
+[387] Style='Normal':     @Override
+[388] Style='Normal':     protected void doFilterInternal(HttpServletRequest request, HttpServletResponse response,
+[389] Style='Normal':                                     FilterChain filterChain) throws ServletException, IOException {
+[390] Style='Normal':         String token = parseJwt(request);
+[391] Style='Normal':         if (token != null && jwtUtils.validateToken(token)) {
+[392] Style='Normal':             String username = jwtUtils.getUsernameFromToken(token);
+[393] Style='Normal':             UserDetails userDetails = userDetailsService.loadUserByUsername(username);
+[394] Style='Normal':             UsernamePasswordAuthenticationToken auth =
+[395] Style='Normal':                     new UsernamePasswordAuthenticationToken(userDetails, null, userDetails.getAuthorities());
+[396] Style='Normal':             auth.setDetails(new WebAuthenticationDetailsSource().buildDetails(request));
+[397] Style='Normal':             SecurityContextHolder.getContext().setAuthentication(auth);
+[398] Style='Normal':         }
+[399] Style='Normal':         filterChain.doFilter(request, response);
+[400] Style='Normal':     }
+[402] Style='Normal':     private String parseJwt(HttpServletRequest request) {
+[403] Style='Normal':         String header = request.getHeader("Authorization");
+[404] Style='Normal':         if (StringUtils.hasText(header) && header.startsWith("Bearer ")) {
+[405] Style='Normal':             return header.substring(7);
+[406] Style='Normal':         }
+[407] Style='Normal':         return null;
+[408] Style='Normal':     }
+[409] Style='Normal': }
+[410] Style='Normal': package com.example.socialnetwork.repository;
+[412] Style='Normal': import java.util.List;
+[413] Style='Normal': import java.util.Optional;
+[415] Style='Normal': @Repository
+[416] Style='Normal': public interface FriendRequestRepository extends JpaRepository<FriendRequest, Long> {
+[418] Style='Normal':     List<FriendRequest> findByReceiverAndStatus(User receiver, FriendshipStatus status);
+[420] Style='Normal':     List<FriendRequest> findBySenderAndStatus(User sender, FriendshipStatus status);
+[422] Style='Normal':     Optional<FriendRequest> findBySenderAndReceiver(User sender, User receiver);
+[424] Style='Normal':     List<FriendRequest> findBySenderAndStatusOrReceiverAndStatus(User sender, FriendshipStatus status1, User receiver, FriendshipStatus status2);
+[425] Style='Normal': }
+[427] Style='Normal': package com.example.socialnetwork.model;
+[429] Style='Normal': @Getter
+[430] Style='Normal': @Setter
+[431] Style='Normal': @Entity
+[432] Style='Normal': @Table(name = "blocks")
+[433] Style='Normal': public class Block {
+[435] Style='Normal':     @Id
+[436] Style='Normal':     @GeneratedValue(strategy = GenerationType.IDENTITY)
+[437] Style='Normal':     private Long id;
+[439] Style='Normal':     @ManyToOne(fetch = FetchType.LAZY)
+[440] Style='Normal':     @JoinColumn(name = "blocker_id", nullable = false)
+[441] Style='Normal':     private User blocker;
+[443] Style='Normal':     @ManyToOne(fetch = FetchType.LAZY)
+[444] Style='Normal':     @JoinColumn(name = "blocked_id", nullable = false)
+[445] Style='Normal':     private User blocked;
+[446] Style='Normal': }
+[447] Style='Normal': package com.example.socialnetwork.dto;
+[449] Style='Normal': import java.time.LocalDate;
+[451] Style='Normal': @Data
+[452] Style='Normal': public class RegisterRequest {
+[454] Style='Normal':     @NotBlank(message = "Username is required")
+[455] Style='Normal':     @Size(min = 5, message = "Username must be at least 5 characters")
+[456] Style='Normal':     private String username;
+[458] Style='Normal':     @NotBlank(message = "Password is required")
+[459] Style='Normal':     @Size(min = 6, message = "Password must be at least 6 characters")
+[460] Style='Normal':     private String password;
+[462] Style='Normal':     private String fio;
+[463] Style='Normal':     private String hobbies;
+[464] Style='Normal':     private String email;
+[465] Style='Normal':     private String phone;
+[466] Style='Normal':     private LocalDate birthDate;
+[467] Style='Normal': }
+[469] Style='Normal': package com.example.socialnetwork.controller;
+[471] Style='Normal': import java.util.List;
+[473] Style='Normal': @RestController
+[474] Style='Normal': @RequestMapping("/api/friends")
+[475] Style='Normal': public class FriendController {
+[477] Style='Normal':     @Autowired
+[478] Style='Normal':     private FriendService friendService;
+[480] Style='Normal':     /** Send a friend request to another user */
+[481] Style='Normal':     @PostMapping("/request/{receiverId}")
+[482] Style='Normal':     public ResponseEntity<?> sendRequest(@PathVariable Long receiverId,
+[483] Style='Normal':                                           @AuthenticationPrincipal UserDetails userDetails) {
+[484] Style='Normal':         try {
+[485] Style='Normal':             return ResponseEntity.ok(friendService.sendRequest(userDetails.getUsername(), receiverId));
+[486] Style='Normal':         } catch (RuntimeException e) {
+[487] Style='Normal':             return ResponseEntity.badRequest().body(e.getMessage());
+[488] Style='Normal':         }
+[489] Style='Normal':     }
+[491] Style='Normal':     /** Accept a friend request */
+[492] Style='Normal':     @PostMapping("/request/{requestId}/accept")
+[493] Style='Normal':     public ResponseEntity<?> acceptRequest(@PathVariable Long requestId,
+[494] Style='Normal':                                             @AuthenticationPrincipal UserDetails userDetails) {
+[495] Style='Normal':         return ResponseEntity.ok(friendService.respondToRequest(requestId, userDetails.getUsername(), true));
+[496] Style='Normal':     }
+[498] Style='Normal':     /** Decline a friend request */
+[499] Style='Normal':     @PostMapping("/request/{requestId}/decline")
+[500] Style='Normal':     public ResponseEntity<?> declineRequest(@PathVariable Long requestId,
+[501] Style='Normal':                                              @AuthenticationPrincipal UserDetails userDetails) {
+[502] Style='Normal':         return ResponseEntity.ok(friendService.respondToRequest(requestId, userDetails.getUsername(), false));
+[503] Style='Normal':     }
+[505] Style='Normal':     /** Get pending incoming friend requests */
+[506] Style='Normal':     @GetMapping("/requests/pending")
+[507] Style='Normal':     public ResponseEntity<List<FriendRequestDto>> getPendingRequests(@AuthenticationPrincipal UserDetails userDetails) {
+[508] Style='Normal':         return ResponseEntity.ok(friendService.getPendingRequests(userDetails.getUsername()));
+[509] Style='Normal':     }
+[511] Style='Normal':     /** Get list of accepted friends */
+[512] Style='Normal':     @GetMapping
+[513] Style='Normal':     public ResponseEntity<List<UserDto>> getFriends(@AuthenticationPrincipal UserDetails userDetails) {
+[514] Style='Normal':         return ResponseEntity.ok(friendService.getFriends(userDetails.getUsername()));
+[515] Style='Normal':     }
+[516] Style='Normal': }
+[518] Style='Normal': /**
+[519] Style='Normal':  * API helper module — all AJAX calls to the Spring Boot backend.
+[520] Style='Normal':  * Base URL points to http://localhost:8080
+[521] Style='Normal':  */
+[522] Style='Normal': const API_BASE = 'http://localhost:8080/api';
+[524] Style='Normal': const API = {
+[525] Style='Normal':   // ── Auth ──────────────────────────────────────────────────────────────
+[526] Style='Normal':   async register(username, password, fio, hobbies, email, phone, birthDate) {
+[527] Style='Normal':     return _post('/auth/register', { username, password, fio, hobbies, email, phone, birthDate }, false);
+[528] Style='Normal':   },
+[530] Style='Normal':   async login(username, password) {
+[531] Style='Normal':     return _post('/auth/login', { username, password }, false);
+[532] Style='Normal':   },
+[534] Style='Normal':   // ── Users ─────────────────────────────────────────────────────────────
+[535] Style='Normal':   async getMe() {
+[536] Style='Normal':     return _get('/users/me');
+[537] Style='Normal':   },
+[539] Style='Normal':   async getUserById(id) {
+[540] Style='Normal':     return _get(`/users/${id}`);
+[541] Style='Normal':   },
+[543] Style='Normal':   async updateProfile(fio, hobbies, email, phone, birthDate, isPrivate) {
+[544] Style='Normal':     return _put('/users/me', { fio, hobbies, email, phone, birthDate, private: isPrivate, isPrivate: isPrivate });
+[545] Style='Normal':   },
+[547] Style='Normal':   async uploadPhoto(file) {
+[548] Style='Normal':     const formData = new FormData();
+[549] Style='Normal':     formData.append('file', file);
+[550] Style='Normal':     return _upload('/users/me/photo', formData);
+[551] Style='Normal':   },
+[553] Style='Normal':   async searchUsers(q, type = 'fio') {
+[554] Style='Normal':     return _get(`/users/search?q=${encodeURIComponent(q)}&type=${encodeURIComponent(type)}`);
+[555] Style='Normal':   },
+[557] Style='Normal':   async blockUser(id) {
+[558] Style='Normal':     return _post(`/users/${id}/block`, null);
+[559] Style='Normal':   },
+[561] Style='Normal':   async unblockUser(id) {
+[562] Style='Normal':     return _post(`/users/${id}/unblock`, null);
+[563] Style='Normal':   },
+[565] Style='Normal':   // ── Friends ───────────────────────────────────────────────────────────
+[566] Style='Normal':   async getFriends() {
+[567] Style='Normal':     return _get('/friends');
+[568] Style='Normal':   },
+[570] Style='Normal':   async getPendingRequests() {
+[571] Style='Normal':     return _get('/friends/requests/pending');
+[572] Style='Normal':   },
+[574] Style='Normal':   async sendFriendRequest(receiverId) {
+[575] Style='Normal':     return _post(`/friends/request/${receiverId}`, null);
+[576] Style='Normal':   },
+[578] Style='Normal':   async acceptRequest(requestId) {
+[579] Style='Normal':     return _post(`/friends/request/${requestId}/accept`, null);
+[580] Style='Normal':   },
+[582] Style='Normal':   async declineRequest(requestId) {
+[583] Style='Normal':     return _post(`/friends/request/${requestId}/decline`, null);
+[584] Style='Normal':   },
+[585] Style='Normal': };
+[587] Style='Normal': // ── Internal helpers ───────────────────────────────────────────────────────
+[589] Style='Normal': function _headers(auth = true) {
+[590] Style='Normal':   const h = { 'Content-Type': 'application/json' };
+[591] Style='Normal':   if (auth) {
+[592] Style='Normal':     const token = localStorage.getItem('token');
+[593] Style='Normal':     if (token) h['Authorization'] = `Bearer ${token}`;
+[594] Style='Normal':   }
+[595] Style='Normal':   return h;
+[596] Style='Normal': }
+[598] Style='Normal': async function _handle(res) {
+[599] Style='Normal':   if (res.ok) {
+[600] Style='Normal':     const text = await res.text();
+[601] Style='Normal':     return text ? JSON.parse(text) : null;
+[602] Style='Normal':   }
+[603] Style='Normal':   let msg;
+[604] Style='Normal':   try { msg = await res.text(); } catch { msg = `HTTP error ${res.status}`; }
+[605] Style='Normal':   if (res.status === 401) {
+[606] Style='Normal':     localStorage.clear();
+[607] Style='Normal':     window.location.href = 'login.html';
+[608] Style='Normal':   }
+[609] Style='Normal':   throw new Error(msg || `HTTP ${res.status}`);
+[610] Style='Normal': }
+[612] Style='Normal': async function _get(path) {
+[613] Style='Normal':   const res = await fetch(API_BASE + path, { headers: _headers() });
+[614] Style='Normal':   return _handle(res);
+[615] Style='Normal': }
+[617] Style='Normal': async function _post(path, body, auth = true) {
+[618] Style='Normal':   const res = await fetch(API_BASE + path, {
+[619] Style='Normal':     method: 'POST',
+[620] Style='Normal':     headers: _headers(auth),
+[621] Style='Normal':     body: body != null ? JSON.stringify(body) : undefined,
+[622] Style='Normal':   });
+[623] Style='Normal':   return _handle(res);
+[624] Style='Normal': }
+[626] Style='Normal': async function _put(path, body) {
+[627] Style='Normal':   const res = await fetch(API_BASE + path, {
+[628] Style='Normal':     method: 'PUT',
+[629] Style='Normal':     headers: _headers(),
+[630] Style='Normal':     body: JSON.stringify(body),
+[631] Style='Normal':   });
+[632] Style='Normal':   return _handle(res);
+[633] Style='Normal': }
+[635] Style='Normal': async function _upload(path, formData) {
+[636] Style='Normal':   const token = localStorage.getItem('token');
+[637] Style='Normal':   const res = await fetch(API_BASE + path, {
+[638] Style='Normal':     method: 'POST',
+[639] Style='Normal':     headers: { 'Authorization': `Bearer ${token}` },
+[640] Style='Normal':     body: formData,
+[641] Style='Normal':   });
+[642] Style='Normal':   return _handle(res);
+[643] Style='Normal': }

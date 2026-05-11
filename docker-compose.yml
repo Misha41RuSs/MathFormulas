@@ -1,0 +1,83 @@
+name: mathformulas
+
+# ─────────────────────────────────────────────────────────────────────
+#  MathFormulas — полный стек
+#
+#  Сервисы:
+#    postgres  — СУБД PostgreSQL 15
+#    backend   — Spring Boot API (порт 8080, виден только внутри сети)
+#    frontend  — nginx: отдаёт статику и проксирует /api/ → backend
+#
+#  Запуск:  docker-compose up --build
+#  Стоп:    docker-compose down
+#  URL:     http://localhost:80  (или просто http://localhost)
+# ─────────────────────────────────────────────────────────────────────
+
+services:
+
+  # ── 1. База данных ──────────────────────────────────────────────────
+  postgres:
+    image: postgres:15-alpine
+    container_name: mathformulas-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB:       mathformulas_db
+      POSTGRES_USER:     postgres
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      # Автоматическая инициализация схемы при первом запуске
+      - ./MathFormulasBackend/src/main/resources/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql
+    networks:
+      - mathnet
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d mathformulas_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ── 2. Spring Boot бэкенд ───────────────────────────────────────────
+  backend:
+    build:
+      context: ./MathFormulasBackend
+      dockerfile: Dockerfile
+    container_name: mathformulas-backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      # Переопределяем datasource, чтобы указывать на сервис postgres, а не localhost
+      SPRING_DATASOURCE_URL:      jdbc:postgresql://postgres:5432/mathformulas_db
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: postgres
+      JWT_SECRET:                 MathFormulasSecretKeyForJWTTokenGenerationChangeThisInProduction2024
+      JWT_EXPIRATION:             86400000
+    networks:
+      - mathnet
+    # Порт 8080 НЕ пробрасывается наружу — доступен только nginx внутри сети
+    expose:
+      - "8080"
+
+  # ── 3. nginx фронтенд ───────────────────────────────────────────────
+  frontend:
+    build:
+      context: ./MathFormulas
+      dockerfile: Dockerfile
+    container_name: mathformulas-frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "80:80"       # Основной адрес: http://localhost
+    networks:
+      - mathnet
+
+# ── Тома ────────────────────────────────────────────────────────────
+volumes:
+  postgres_data:
+
+# ── Сеть ────────────────────────────────────────────────────────────
+networks:
+  mathnet:
+    driver: bridge
