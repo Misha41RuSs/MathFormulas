@@ -30,6 +30,8 @@ services:
       - ./MathFormulasBackend/src/main/resources/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql
     networks:
       - mathnet
+    ports:
+      - "5432:5432" 
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U postgres -d mathformulas_db"]
       interval: 10s

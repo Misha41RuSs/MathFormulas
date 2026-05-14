@@ -13,7 +13,7 @@ const getAuthHeader = () => {
 /**
  * Получить статистику пользователя
  */
-export const getUserStatistics = async () => {
+const getUserStatistics = async () => {
     try {
         const response = await fetch(API_URL, {
             method: 'GET',
@@ -44,7 +44,7 @@ export const getUserStatistics = async () => {
 /**
  * Получить историю тестов
  */
-export const getTestHistory = async () => {
+const getTestHistory = async () => {
     try {
         const response = await fetch(`${API_URL}/history`, {
             method: 'GET',
@@ -75,7 +75,7 @@ export const getTestHistory = async () => {
 /**
  * Отправить результат теста
  */
-export const submitTestResult = async (testName, score, totalQuestions, correctAnswers) => {
+const submitTestResult = async (testName, score, totalQuestions, correctAnswers) => {
     try {
         const response = await fetch(`${API_URL}/submit`, {
             method: 'POST',

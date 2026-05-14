@@ -26,12 +26,12 @@
     <div id="root"></div>
     
     <!-- Сервисы -->
-    <script src="src/services/auth.js"></script>
+    <script src="src/services/auth.js?v=2"></script>
     <script>
         // Делаем сервис статистики доступным глобально
         window.StatisticsService = {};
     </script>
-    <script src="src/services/statistics.js"></script>
+    <script src="src/services/statistics.js?v=2"></script>
     <script>
         // Экспортируем функции из модуля
         window.StatisticsService = {
@@ -42,8 +42,8 @@
     </script>
     
     <!-- Компоненты приложения -->
-    <script type="text/babel" src="src/components/Auth.jsx"></script>
-    <script type="text/babel" src="src/components/Interactive.jsx"></script>
-    <script type="text/babel" src="src/components/MathApp.jsx"></script>
+    <script type="text/babel" src="src/components/Auth.jsx?v=2"></script>
+    <script type="text/babel" src="src/components/Interactive.jsx?v=2"></script>
+    <script type="text/babel" src="src/components/MathApp.jsx?v=2"></script>
 </body>
 </html>

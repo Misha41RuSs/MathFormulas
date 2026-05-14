@@ -801,10 +801,22 @@ function MathFormula({ latex, displayMode = true }) {
 }
 
 // Компонент карточки формулы
-function FormulaCard({ title, formula, solution, category, onClick }) {
+function FormulaCard({ title, formula, solution, category, onClick, isFavorite, onToggleFavorite }) {
     return (
         <div className="formula-card" data-category={category} onClick={onClick}>
-            <h3>{title}</h3>
+            <div className="formula-card-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+                <h3>{title}</h3>
+                <button 
+                    className={`favorite-btn ${isFavorite ? 'active' : ''}`}
+                    onClick={(e) => {
+                        e.stopPropagation();
+                        onToggleFavorite && onToggleFavorite(title);
+                    }}
+                    title={isFavorite ? "Убрать из избранного" : "Добавить в избранное"}
+                >
+                    {isFavorite ? '⭐' : '☆'}
+                </button>
+            </div>
             <div className="formula">
                 <MathFormula latex={formula} />
             </div>
@@ -1106,6 +1118,11 @@ function App() {
     const [notification, setNotification] = useState(null);
     const [interactiveMode, setInteractiveMode] = useState('calculator'); // calculator, graph, stats
     const [selectedCategory, setSelectedCategory] = useState('all'); // для фильтрации формул
+    const [searchQuery, setSearchQuery] = useState('');
+    const [favorites, setFavorites] = useState(() => {
+        const saved = localStorage.getItem('mathFavorites');
+        return saved ? JSON.parse(saved) : [];
+    });
     const [user, setUser] = useState(null);
     const [isAuthenticated, setIsAuthenticated] = useState(false);
     const [authChecking, setAuthChecking] = useState(true);
@@ -1137,6 +1154,18 @@ function App() {
             document.body.classList.add('light-theme');
         }
     }, []);
+
+    useEffect(() => {
+        localStorage.setItem('mathFavorites', JSON.stringify(favorites));
+    }, [favorites]);
+
+    const toggleFavorite = (title) => {
+        setFavorites(prev => 
+            prev.includes(title) 
+                ? prev.filter(t => t !== title)
+                : [...prev, title]
+        );
+    };
 
     const toggleTheme = () => {
         const newTheme = theme === 'dark' ? 'light' : 'dark';
@@ -1626,12 +1655,27 @@ function App() {
             <main>
                 {activeTab === 'formulas' && (
                     <section className="formulas-section">
+                        <div className="search-container">
+                            <input
+                                type="text"
+                                className="search-input"
+                                placeholder="🔍 Поиск формул по названию..."
+                                value={searchQuery}
+                                onChange={(e) => setSearchQuery(e.target.value)}
+                            />
+                        </div>
                         <div className="category-filter">
                             <button 
                                 className={`filter-btn ${selectedCategory === 'all' ? 'active' : ''}`}
                                 onClick={() => setSelectedCategory('all')}
                             >
                                 Все формулы
+                            </button>
+                            <button 
+                                className={`filter-btn ${selectedCategory === 'favorites' ? 'active' : ''}`}
+                                onClick={() => setSelectedCategory('favorites')}
+                            >
+                                ⭐ Избранное
                             </button>
                             <button 
                                 className={`filter-btn ${selectedCategory === 'algebra' ? 'active' : ''}`}
@@ -1678,11 +1722,16 @@ function App() {
                         </div>
                         <div className="formulas-grid">
                             {formulas
-                                .filter(f => selectedCategory === 'all' || f.category === selectedCategory)
+                                .filter(f => selectedCategory === 'all' || 
+                                            (selectedCategory === 'favorites' && favorites.includes(f.title)) ||
+                                            f.category === selectedCategory)
+                                .filter(f => f.title.toLowerCase().includes(searchQuery.toLowerCase()))
                                 .map((formula, index) => (
                                     <FormulaCard
                                         key={index}
                                         {...formula}
+                                        isFavorite={favorites.includes(formula.title)}
+                                        onToggleFavorite={toggleFavorite}
                                         onClick={() => handleFormulaClick(formula.formula)}
                                     />
                                 ))}
